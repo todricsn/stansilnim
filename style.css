@@ -41,3 +41,4 @@
 @keyframes intro-exit{0%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}
 @media(prefers-reduced-motion:reduce){.brand-intro{display:none}}
 @media(max-width:450px){.brand-author{font-size:12px}.brand-author small{font-size:10px}header{gap:4px}.brand{gap:6px}.brand .brand-mark img{width:100px}}
+.meet-gallery{padding:clamp(28px,4vw,60px) 0}.meet-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}.meet-photos img{display:block;width:100%;height:auto;border-radius:20px}.clip-links{display:flex;flex-wrap:wrap;gap:8px}.clip-links a{border-radius:24px;padding:10px 18px;background:var(--grey)}.clip-links a:hover,.clip-links a:focus-visible{background:var(--acid)}@media(max-width:600px){.meet-photos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.meet-photos img{flex:none;width:75%;scroll-snap-align:start}}
